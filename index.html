@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>京都旅行記</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <h1 id="top">京都旅行記</h1>
+    <button class="hamburger" aria-controls="main-nav" aria-expanded="false" aria-label="メニュー">
+      <span class="bar bar-top"></span>
+      <span class="bar bar-middle"></span>
+      <span class="bar bar-bottom"></span>
+    </button>
+  </header>
+
+  <nav id="main-nav" class="navbar" role="navigation" aria-label="メインナビ" aria-hidden="true">
+    <button class="nav-close" aria-label="メニューを閉じる">&times;</button>
+    <ul>
+      <li><a href="#top">Top</a></li>
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#map-section">Maps</a></li>
+      <li><a href="#weather">Weather</a></li>
+    </ul>
+  </nav>
+
+  <div id="nav-overlay" class="nav-overlay" aria-hidden="true" tabindex="-1"></div>
+
+  <main>
+    <h2 id="photos">Photos</h2>
+    <div class="photos-container">
+      <img class="photo" src="images/img01.jpg" alt="京都の風景1">
+      <img class="photo" src="images/img02.jpg" alt="京都の風景2">
+      <img class="photo" src="images/img03.jpg" alt="京都の風景3">
+      <img class="photo" src="images/img04.jpg" alt="京都の風景4">
+      <img class="photo" src="images/img05.jpg" alt="京都の風景5">
+      <img class="photo" src="images/img06.jpg" alt="京都の風景6">
+      <img class="photo" src="images/img07.jpg" alt="京都の風景7">
+      <img class="photo" src="images/img08.jpg" alt="京都の風景8">
+      <img class="photo" src="images/img09.jpg" alt="京都の風景9">
+    </div>
+
+    <!-- モーダル -->
+    <div id="modal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="modal-img">
+    </div>
+
+    <div class="content-row">
+      <div class="weather-section">
+        <h2 id="weather">Weather</h2>
+        <div class="weather-container">
+          <h3>嵐山の現在の天気</h3>
+          <div id="weather-info">
+            <p>天気情報を読み込み中...</p>
+          </div>
+        </div>
+      </div>
+      <div class="map-section">
+        <h2>Map</h2>
+        <div class="map-container" id="map-section">
+          <iframe src="https://www.google.com/maps/d/embed?mid=1Te1DKwy57NXuHYFmp9rWzAeb2teiLV0" width="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+   
+  </main>
+  <footer>
+    <p>&copy; 2025 京都旅行記</p>
+  </footer>
+</body>
+
+</html>
